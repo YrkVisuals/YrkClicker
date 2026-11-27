@@ -1,0 +1,7 @@
+English :
+  to modify the app or launch it,
+  open the .slnx in visual studio 2026.
+
+francais :
+  pour modifier le projet ou jouer au jeu,
+  lancer le .slnx dans visual studio 2026.
